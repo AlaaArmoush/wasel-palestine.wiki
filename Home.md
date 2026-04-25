@@ -135,7 +135,7 @@ Client → FastAPI Router → Auth Dependency → Endpoint → Service → DB �
 
 ## API Documentation
 
-The API follows the OpenAPI 3.0 standard. All endpoints are documented with request schemas, response models, and error codes. Two interfaces are available:
+The API follows the OpenAPI 3.0 standard. All endpoints are documented with request schemas, response models, and error codes. Two interfaces are Available:
 
 - **ApiDog**: [https://uvy7q6mf8n.apidog.io/](https://uvy7q6mf8n.apidog.io/)
 - **Swagger UI** (interactive, try endpoints directly): `http://localhost:8000/api/docs`
